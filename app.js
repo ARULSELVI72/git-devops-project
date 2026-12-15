@@ -1,7 +1,5 @@
-console.log("Git DevOps Project is running!");
-
-function welcome() {
-    return "Welcome to Version Controlled DevOps!";
+function showVersion() {
+    return "Version 1.0";
 }
 
-console.log(welcome());
+console.log(showVersion());
